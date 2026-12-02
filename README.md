@@ -1,5 +1,5 @@
 
-# hicig-2024-cs1-001
+# hicig-2024-cs-001
 
 - Name: Hammad Raza
 - Registration number: 2024-cs-001
