@@ -1,8 +1,8 @@
 
-# hicig-2024-cse-089
+# hicig-2024-cs1-001
 
-- Name: Talal Ahmad
-- Registration number: 2024-cse-089
+- Name: Hammad Raza
+- Registration number: 2024-cs-001
 - Toolchain: C++
 
 
